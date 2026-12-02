@@ -13,5 +13,14 @@
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/shamkrishnak732/leetcode/tree/master/0007-reverse-integer) |
+| [0412-fizz-buzz](https://github.com/shamkrishnak732/leetcode/tree/master/0412-fizz-buzz) |
 | [2235-add-two-integers](https://github.com/shamkrishnak732/leetcode/tree/master/2235-add-two-integers) |
+## String
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/shamkrishnak732/leetcode/tree/master/0412-fizz-buzz) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/shamkrishnak732/leetcode/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
