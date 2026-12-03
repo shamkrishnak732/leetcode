@@ -15,6 +15,7 @@
 | [0007-reverse-integer](https://github.com/shamkrishnak732/leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/shamkrishnak732/leetcode/tree/master/0009-palindrome-number) |
 | [0412-fizz-buzz](https://github.com/shamkrishnak732/leetcode/tree/master/0412-fizz-buzz) |
+| [0509-fibonacci-number](https://github.com/shamkrishnak732/leetcode/tree/master/0509-fibonacci-number) |
 | [2235-add-two-integers](https://github.com/shamkrishnak732/leetcode/tree/master/2235-add-two-integers) |
 ## String
 |  |
@@ -25,4 +26,16 @@
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/shamkrishnak732/leetcode/tree/master/0412-fizz-buzz) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/shamkrishnak732/leetcode/tree/master/0509-fibonacci-number) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/shamkrishnak732/leetcode/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/shamkrishnak732/leetcode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
