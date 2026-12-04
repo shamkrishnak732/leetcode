@@ -15,6 +15,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/shamkrishnak732/leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/shamkrishnak732/leetcode/tree/master/0009-palindrome-number) |
+| [0231-power-of-two](https://github.com/shamkrishnak732/leetcode/tree/master/0231-power-of-two) |
 | [0412-fizz-buzz](https://github.com/shamkrishnak732/leetcode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/shamkrishnak732/leetcode/tree/master/0509-fibonacci-number) |
 | [2235-add-two-integers](https://github.com/shamkrishnak732/leetcode/tree/master/2235-add-two-integers) |
@@ -37,6 +38,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/shamkrishnak732/leetcode/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/shamkrishnak732/leetcode/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
@@ -46,4 +48,8 @@
 |  |
 | ------- |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/shamkrishnak732/leetcode/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/shamkrishnak732/leetcode/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
