@@ -26,6 +26,7 @@
 | [0058-length-of-last-word](https://github.com/shamkrishnak732/leetcode/tree/master/0058-length-of-last-word) |
 | [0412-fizz-buzz](https://github.com/shamkrishnak732/leetcode/tree/master/0412-fizz-buzz) |
 | [0709-to-lower-case](https://github.com/shamkrishnak732/leetcode/tree/master/0709-to-lower-case) |
+| [1556-thousand-separator](https://github.com/shamkrishnak732/leetcode/tree/master/1556-thousand-separator) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/shamkrishnak732/leetcode/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 ## Simulation
 |  |
