@@ -19,6 +19,7 @@
 | [0412-fizz-buzz](https://github.com/shamkrishnak732/leetcode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/shamkrishnak732/leetcode/tree/master/0509-fibonacci-number) |
 | [2235-add-two-integers](https://github.com/shamkrishnak732/leetcode/tree/master/2235-add-two-integers) |
+| [2469-convert-the-temperature](https://github.com/shamkrishnak732/leetcode/tree/master/2469-convert-the-temperature) |
 | [2806-account-balance-after-rounded-purchase](https://github.com/shamkrishnak732/leetcode/tree/master/2806-account-balance-after-rounded-purchase) |
 ## String
 |  |
