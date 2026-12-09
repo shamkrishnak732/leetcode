@@ -16,6 +16,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/shamkrishnak732/leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/shamkrishnak732/leetcode/tree/master/0009-palindrome-number) |
+| [0069-sqrtx](https://github.com/shamkrishnak732/leetcode/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/shamkrishnak732/leetcode/tree/master/0231-power-of-two) |
 | [0412-fizz-buzz](https://github.com/shamkrishnak732/leetcode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/shamkrishnak732/leetcode/tree/master/0509-fibonacci-number) |
@@ -59,4 +60,12 @@
 | ------- |
 | [0231-power-of-two](https://github.com/shamkrishnak732/leetcode/tree/master/0231-power-of-two) |
 | [1486-xor-operation-in-an-array](https://github.com/shamkrishnak732/leetcode/tree/master/1486-xor-operation-in-an-array) |
+## Binary Search
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/shamkrishnak732/leetcode/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/shamkrishnak732/leetcode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
