@@ -11,6 +11,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/shamkrishnak732/leetcode/tree/master/0001-two-sum) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/shamkrishnak732/leetcode/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
+| [3120-count-the-number-of-special-characters-i](https://github.com/shamkrishnak732/leetcode/tree/master/3120-count-the-number-of-special-characters-i) |
 ## Math
 |  |
 | ------- |
@@ -34,6 +35,7 @@
 | [0709-to-lower-case](https://github.com/shamkrishnak732/leetcode/tree/master/0709-to-lower-case) |
 | [1556-thousand-separator](https://github.com/shamkrishnak732/leetcode/tree/master/1556-thousand-separator) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/shamkrishnak732/leetcode/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
+| [3120-count-the-number-of-special-characters-i](https://github.com/shamkrishnak732/leetcode/tree/master/3120-count-the-number-of-special-characters-i) |
 ## Simulation
 |  |
 | ------- |
