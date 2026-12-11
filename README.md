@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/shamkrishnak732/leetcode/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/shamkrishnak732/leetcode/tree/master/0035-search-insert-position) |
+| [0268-missing-number](https://github.com/shamkrishnak732/leetcode/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/shamkrishnak732/leetcode/tree/master/0704-binary-search) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shamkrishnak732/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1672-richest-customer-wealth](https://github.com/shamkrishnak732/leetcode/tree/master/1672-richest-customer-wealth) |
@@ -13,6 +14,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/shamkrishnak732/leetcode/tree/master/0001-two-sum) |
+| [0268-missing-number](https://github.com/shamkrishnak732/leetcode/tree/master/0268-missing-number) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/shamkrishnak732/leetcode/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/shamkrishnak732/leetcode/tree/master/3120-count-the-number-of-special-characters-i) |
 ## Math
@@ -22,6 +24,7 @@
 | [0009-palindrome-number](https://github.com/shamkrishnak732/leetcode/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/shamkrishnak732/leetcode/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/shamkrishnak732/leetcode/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/shamkrishnak732/leetcode/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/shamkrishnak732/leetcode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/shamkrishnak732/leetcode/tree/master/0509-fibonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/shamkrishnak732/leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -65,6 +68,7 @@
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/shamkrishnak732/leetcode/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/shamkrishnak732/leetcode/tree/master/0268-missing-number) |
 | [1486-xor-operation-in-an-array](https://github.com/shamkrishnak732/leetcode/tree/master/1486-xor-operation-in-an-array) |
 | [3827-count-monobit-integers](https://github.com/shamkrishnak732/leetcode/tree/master/3827-count-monobit-integers) |
 ## Binary Search
@@ -72,6 +76,7 @@
 | ------- |
 | [0035-search-insert-position](https://github.com/shamkrishnak732/leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/shamkrishnak732/leetcode/tree/master/0069-sqrtx) |
+| [0268-missing-number](https://github.com/shamkrishnak732/leetcode/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/shamkrishnak732/leetcode/tree/master/0704-binary-search) |
 ## Newton's Method
 |  |
@@ -81,4 +86,8 @@
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/shamkrishnak732/leetcode/tree/master/1672-richest-customer-wealth) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/shamkrishnak732/leetcode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
