@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/shamkrishnak732/leetcode/tree/master/0001-two-sum) |
+| [0035-search-insert-position](https://github.com/shamkrishnak732/leetcode/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/shamkrishnak732/leetcode/tree/master/0704-binary-search) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shamkrishnak732/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1672-richest-customer-wealth](https://github.com/shamkrishnak732/leetcode/tree/master/1672-richest-customer-wealth) |
@@ -69,6 +70,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/shamkrishnak732/leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/shamkrishnak732/leetcode/tree/master/0069-sqrtx) |
 | [0704-binary-search](https://github.com/shamkrishnak732/leetcode/tree/master/0704-binary-search) |
 ## Newton's Method
