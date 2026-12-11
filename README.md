@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/shamkrishnak732/leetcode/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/shamkrishnak732/leetcode/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/shamkrishnak732/leetcode/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/shamkrishnak732/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/shamkrishnak732/leetcode/tree/master/0704-binary-search) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shamkrishnak732/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1672-richest-customer-wealth](https://github.com/shamkrishnak732/leetcode/tree/master/1672-richest-customer-wealth) |
@@ -16,6 +17,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/shamkrishnak732/leetcode/tree/master/0001-two-sum) |
 | [0268-missing-number](https://github.com/shamkrishnak732/leetcode/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/shamkrishnak732/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/shamkrishnak732/leetcode/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/shamkrishnak732/leetcode/tree/master/3120-count-the-number-of-special-characters-i) |
 ## Math
@@ -78,6 +80,7 @@
 | [0035-search-insert-position](https://github.com/shamkrishnak732/leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/shamkrishnak732/leetcode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/shamkrishnak732/leetcode/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/shamkrishnak732/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/shamkrishnak732/leetcode/tree/master/0704-binary-search) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/shamkrishnak732/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Newton's Method
@@ -92,5 +95,10 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/shamkrishnak732/leetcode/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/shamkrishnak732/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/shamkrishnak732/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0349-intersection-of-two-arrays](https://github.com/shamkrishnak732/leetcode/tree/master/0349-intersection-of-two-arrays) |
 <!---LeetCode Topics End-->
