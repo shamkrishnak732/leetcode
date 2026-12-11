@@ -10,6 +10,7 @@
 | [0704-binary-search](https://github.com/shamkrishnak732/leetcode/tree/master/0704-binary-search) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shamkrishnak732/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1672-richest-customer-wealth](https://github.com/shamkrishnak732/leetcode/tree/master/1672-richest-customer-wealth) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/shamkrishnak732/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -78,6 +79,7 @@
 | [0069-sqrtx](https://github.com/shamkrishnak732/leetcode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/shamkrishnak732/leetcode/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/shamkrishnak732/leetcode/tree/master/0704-binary-search) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/shamkrishnak732/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Newton's Method
 |  |
 | ------- |
@@ -90,4 +92,5 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/shamkrishnak732/leetcode/tree/master/0268-missing-number) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/shamkrishnak732/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 <!---LeetCode Topics End-->
