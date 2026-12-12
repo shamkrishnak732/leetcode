@@ -12,6 +12,7 @@
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shamkrishnak732/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1672-richest-customer-wealth](https://github.com/shamkrishnak732/leetcode/tree/master/1672-richest-customer-wealth) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/shamkrishnak732/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/shamkrishnak732/leetcode/tree/master/2980-check-if-bitwise-or-has-trailing-zeros) |
 ## Hash Table
 |  |
 | ------- |
@@ -73,6 +74,7 @@
 | [0231-power-of-two](https://github.com/shamkrishnak732/leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/shamkrishnak732/leetcode/tree/master/0268-missing-number) |
 | [1486-xor-operation-in-an-array](https://github.com/shamkrishnak732/leetcode/tree/master/1486-xor-operation-in-an-array) |
+| [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/shamkrishnak732/leetcode/tree/master/2980-check-if-bitwise-or-has-trailing-zeros) |
 | [3827-count-monobit-integers](https://github.com/shamkrishnak732/leetcode/tree/master/3827-count-monobit-integers) |
 ## Binary Search
 |  |
