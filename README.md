@@ -10,6 +10,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/shamkrishnak732/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/shamkrishnak732/leetcode/tree/master/0704-binary-search) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shamkrishnak732/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1480-running-sum-of-1d-array](https://github.com/shamkrishnak732/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/shamkrishnak732/leetcode/tree/master/1672-richest-customer-wealth) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/shamkrishnak732/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/shamkrishnak732/leetcode/tree/master/2980-check-if-bitwise-or-has-trailing-zeros) |
@@ -103,4 +104,8 @@
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/shamkrishnak732/leetcode/tree/master/0349-intersection-of-two-arrays) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/shamkrishnak732/leetcode/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
