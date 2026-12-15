@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/shamkrishnak732/leetcode/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/shamkrishnak732/leetcode/tree/master/0035-search-insert-position) |
+| [0169-majority-element](https://github.com/shamkrishnak732/leetcode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/shamkrishnak732/leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/shamkrishnak732/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/shamkrishnak732/leetcode/tree/master/0704-binary-search) |
@@ -18,6 +19,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/shamkrishnak732/leetcode/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/shamkrishnak732/leetcode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/shamkrishnak732/leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/shamkrishnak732/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/shamkrishnak732/leetcode/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
@@ -98,6 +100,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/shamkrishnak732/leetcode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/shamkrishnak732/leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/shamkrishnak732/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/shamkrishnak732/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -109,4 +112,16 @@
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/shamkrishnak732/leetcode/tree/master/1480-running-sum-of-1d-array) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/shamkrishnak732/leetcode/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/shamkrishnak732/leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/shamkrishnak732/leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
