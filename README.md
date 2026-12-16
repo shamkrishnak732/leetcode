@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/shamkrishnak732/leetcode/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/shamkrishnak732/leetcode/tree/master/0014-longest-common-prefix) |
 | [0035-search-insert-position](https://github.com/shamkrishnak732/leetcode/tree/master/0035-search-insert-position) |
 | [0169-majority-element](https://github.com/shamkrishnak732/leetcode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/shamkrishnak732/leetcode/tree/master/0268-missing-number) |
@@ -44,6 +45,7 @@
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/shamkrishnak732/leetcode/tree/master/0014-longest-common-prefix) |
 | [0058-length-of-last-word](https://github.com/shamkrishnak732/leetcode/tree/master/0058-length-of-last-word) |
 | [0412-fizz-buzz](https://github.com/shamkrishnak732/leetcode/tree/master/0412-fizz-buzz) |
 | [0709-to-lower-case](https://github.com/shamkrishnak732/leetcode/tree/master/0709-to-lower-case) |
@@ -124,4 +126,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/shamkrishnak732/leetcode/tree/master/0169-majority-element) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/shamkrishnak732/leetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
