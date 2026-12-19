@@ -8,6 +8,7 @@
 | [0014-longest-common-prefix](https://github.com/shamkrishnak732/leetcode/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shamkrishnak732/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/shamkrishnak732/leetcode/tree/master/0035-search-insert-position) |
+| [0136-single-number](https://github.com/shamkrishnak732/leetcode/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/shamkrishnak732/leetcode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/shamkrishnak732/leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/shamkrishnak732/leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -78,6 +79,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/shamkrishnak732/leetcode/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/shamkrishnak732/leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/shamkrishnak732/leetcode/tree/master/0268-missing-number) |
 | [1486-xor-operation-in-an-array](https://github.com/shamkrishnak732/leetcode/tree/master/1486-xor-operation-in-an-array) |
